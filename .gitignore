@@ -1,0 +1,9 @@
+# Save files are runtime data, not source.
+saves/*.sav
+!saves/.gitkeep
+
+# GNU Prolog compilation output.
+*.exe
+*.o
+*.obj
+*.wam
